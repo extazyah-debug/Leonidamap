@@ -3,6 +3,7 @@
 ![Latest release](https://img.shields.io/github/v/release/extazyah-debug/Leonidamap)
 ![Downloads](https://img.shields.io/github/downloads/extazyah-debug/Leonidamap/total)
 ![Platform](https://img.shields.io/badge/Platform-Windows-blue)
+[![Discord Support](https://img.shields.io/badge/Discord-Support-5865F2?logo=discord&logoColor=white)](https://discord.gg/eP76PDUtA)
 
 ## About
 
