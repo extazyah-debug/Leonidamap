@@ -46,6 +46,8 @@ designed to enhance exploration and help players reach 100% completion.
 4. Make sure ViceHook.dll is installed.
 5. Launch the game.
 
+LMB users: Install LMB’s internal mod loader before installing LeonidaMap. ViceHook alone may not be sufficient. One user confirmed that the mod works after enabling the internal mod loader.
+
 ## Controls
 
 | Key | Action |
